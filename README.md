@@ -2,10 +2,10 @@
 
 This is a Laravel API that converts money from one currency to another using Fixer.io. The conversion results are saved into the database.
 
-# Setup
+### Setup
 
 Clone the project:
-git clone https://github.com/yourusername/currency-ap.git
+git clone https://github.com/milaNasteva/currency-ap.git
 cd currency-ap
 
 
@@ -36,7 +36,7 @@ Install dependencies and run migrations:
 docker exec -it app composer install
 docker exec -it app php artisan migrate
 
-# API Endpoint
+### API Endpoint
 
 POST /api/admin/convert
 
@@ -71,13 +71,13 @@ Example response
   }
 }
 
-# Testing
+### Testing
 
 Run tests with:
 
 php artisan test --filter ConversionTest
 
-# Database
+### Database
 
 Converted values are stored in the conversions table.
 
